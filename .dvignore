@@ -1,0 +1,142 @@
+# dv-ignore-version: 1
+
+# ============================================================
+# Unreal Engine 5 - Diversion .dvignore
+# Blueprint project, ready for future C++
+# ============================================================
+
+
+# ============================================================
+# Unreal Engine - generated / rebuildable project files
+# ============================================================
+
+/Binaries/
+/Intermediate/
+/Saved/
+/DerivedDataCache/
+
+
+# Generated directories may also exist inside plugins/subfolders
+
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+
+
+# ============================================================
+# Developer-local Unreal sandbox
+# ============================================================
+
+# Personal test assets, maps, Blueprints, experiments, etc.
+# This folder stays local to each developer.
+
+/Content/Developers/
+
+
+# ============================================================
+# Unreal Build Tool / temporary build files
+# ============================================================
+
+**/obj/
+
+*.uatbuildrecord
+*.csprojAssemblyReference.cache
+
+WritePermissions.*.temp
+
+
+# ============================================================
+# Plugins
+# ============================================================
+
+# Plugin Intermediate data is always rebuildable.
+
+Plugins/**/Intermediate/
+
+
+# IMPORTANT:
+# Do NOT globally ignore:
+#
+# Plugins/**/Binaries/
+#
+# Some Marketplace / third-party plugins may require
+# precompiled binaries, especially when a developer does not
+# compile the plugin locally.
+
+
+# ============================================================
+# Visual Studio
+# ============================================================
+
+.vs/
+
+*.suo
+*.user
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+
+# ============================================================
+# Generated IDE project files
+# ============================================================
+
+*.sln
+*.slnx
+
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+*.xcodeproj
+*.xcworkspace
+
+*.code-workspace
+
+
+# ============================================================
+# JetBrains Rider
+# ============================================================
+
+.idea/
+
+*.DotSettings.user
+
+
+# ============================================================
+# Python
+# ============================================================
+
+__pycache__/
+*.pyc
+*.pyo
+
+
+# ============================================================
+# Operating system generated files
+# ============================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# ============================================================
+# Temporary / log files
+# ============================================================
+
+*.tmp
+*.temp
+*.log
+*.swp
+*~
+
+
+# ============================================================
+# Other version-control metadata
+# ============================================================
+
+.git/
+
+.p4sync.txt
