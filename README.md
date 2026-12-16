@@ -1,5 +1,7 @@
 # Prism Of Darkness
 
+![Prism Of Darkness](Screenshots/01.jpg)
+
 Turn-based RPG in a dark fantasy world. Team project 4 at Futuregames, five weeks, 8 people.
 I was the only programmer. Unreal Engine 5.8, Blueprints.
 
@@ -15,3 +17,5 @@ What I made:
 - the tutorial (`Content/Blueprints/Tutorial`)
 - combat and the arena (`Content/Blueprints/ArenaManager`, `Content/Blueprints/Core`)
 - UI, potions, gamepad support and settings (`Content/UI`)
+
+![Prism Of Darkness](Screenshots/02.jpg)
